@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lubum Construction SARL – Produits</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html"><span>Lubum Construction SARL</span></a>
+    <nav class="nav">
+      <a href="index.html">Accueil</a>
+      <a class="active" href="products.html">Produits</a>
+      <a class="btn" href="order.html">Passer votre commande</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <h1>Nos produits</h1>
+  <p>Tarifs indicatifs en <span id="currency"></span>. Vérifiez la disponibilité et les frais de livraison selon votre zone.</p>
+  <div id="product-list" class="cards"></div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p class="copyright">© <span id="y"></span> Lubum Construction SARL.</p>
+  </div>
+</footer>
+
+<script src="assets/js/config.js"></script>
+<script src="assets/js/app.js"></script>
+<script>
+document.getElementById('y').textContent = new Date().getFullYear();
+document.getElementById('currency').textContent = LUCO.CURRENCY;
+</script>
+</body>
+</html>

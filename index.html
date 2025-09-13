@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lubum Construction SARL – Accueil</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html">
+      <img src="images/logo.png" alt="Logo LUCO" onerror="this.style.display='none'">
+      <span>Lubum Construction SARL</span>
+    </a>
+    <nav class="nav">
+      <a href="index.html">Accueil</a>
+      <a href="products.html">Produits</a>
+      <a class="btn" href="order.html">Passer votre commande</a>
+      <a href="#apropos">À propos</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="container">
+      <h1>La qualité au service de vos constructions</h1>
+      <p>Blocs manufacturés, gravier, sable, ciment – livraison rapide à Lubumbashi et environs.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="order.html">Passer votre commande</a>
+        <a class="btn" href="products.html">Voir nos produits</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="produits" class="container">
+    <h2>Produits phares</h2>
+    <div id="home-products" class="cards"></div>
+  </section>
+
+  <section id="apropos" class="container about">
+    <h2>À propos</h2>
+    <p>LUCO Carrière fournit des matériaux de construction de qualité : blocs de ciment, gravier, sable et ciment. Notre équipe assure la production, l’entreposage et la livraison avec rigueur.</p>
+  </section>
+</main>
+
+<footer id="contact" class="site-footer">
+  <div class="container grid">
+    <div>
+      <h3>Contact</h3>
+      <p>632, avenue Kabalo coin Ruwe, Lubumbashi</p>
+      <p>Tél/WhatsApp : +243 818 099 450</p>
+      <p>Email : emmaservicesdrc@gmail.com</p>
+    </div>
+    <div>
+      <h3>Commande rapide</h3>
+      <a class="btn btn-primary" href="order.html">Passer votre commande</a>
+    </div>
+  </div>
+  <p class="copyright">© <span id="y"></span> Lubum Construction SARL. Tous droits réservés.</p>
+</footer>
+
+<script src="assets/js/config.js"></script>
+<script src="assets/js/app.js"></script>
+<script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>

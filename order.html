@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Passer votre commande – LUCO</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html"><span>Lubum Construction SARL</span></a>
+    <nav class="nav">
+      <a href="index.html">Accueil</a>
+      <a href="products.html">Produits</a>
+      <a class="active btn" href="order.html">Passer votre commande</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <h1>Passer votre commande</h1>
+
+  <form id="order-form" class="card form">
+    <div class="row">
+      <label for="name">Nom et prénom</label>
+      <input id="name" name="name" type="text" required>
+    </div>
+    <div class="row">
+      <label for="phone">Téléphone / WhatsApp</label>
+      <input id="phone" name="phone" type="tel" required>
+    </div>
+    <div class="row">
+      <label for="product">Produit</label>
+      <select id="product" name="product" required></select>
+    </div>
+    <div class="row">
+      <label for="qty">Quantité</label>
+      <input id="qty" name="qty" type="number" min="1" value="1" required>
+    </div>
+    <div class="row">
+      <label for="address">Adresse de livraison</label>
+      <input id="address" name="address" type="text" required>
+    </div>
+    <div class="row">
+      <label for="note">Remarque (optionnel)</label>
+      <textarea id="note" name="note" rows="3" placeholder="Ex. Heure souhaitée, accès chantier…"></textarea>
+    </div>
+
+    <div class="total">
+      <span>Total estimatif :</span>
+      <strong id="total">0</strong>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Envoyer la commande sur WhatsApp</button>
+  </form>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p class="copyright">© <span id="y"></span> Lubum Construction SARL.</p>
+  </div>
+</footer>
+
+<script src="assets/js/config.js"></script>
+<script src="assets/js/app.js"></script>
+<script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>
